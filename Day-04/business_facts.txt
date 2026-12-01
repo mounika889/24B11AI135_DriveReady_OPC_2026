@@ -1,0 +1,20 @@
+MediFlow AI is a fictional hospital administration prototype.
+Cardiology demo fee is INR 700.
+Dermatology demo fee is INR 500.
+General medicine demo fee is INR 400.
+Pediatrics demo fee is INR 450.
+Reception demo hours Monday to Saturday are 9 AM to 6 PM.
+Sunday demo reception hours are 10 AM to 2 PM.
+Consultation estimates equal fee times quantity.
+Unknown departments require reception enquiry.
+Catalogue membership does not establish doctor availability.
+Requests require a name, department, quantity and requested date.
+Quantity must be between 1 and 10 for a saved request.
+Explicit consent is required to save a demo request.
+Only approved fictional records may be saved in Day 04.
+A saved request is not a confirmed appointment.
+Actual cancellations and rescheduling require reception.
+Reminders are not operational.
+No diagnoses or prescriptions are provided.
+Medical emergencies require local emergency services.
+Never enter real patient data in the prototype.
