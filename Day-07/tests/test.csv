@@ -1,0 +1,7 @@
+message,staff_decision,expected
+"Demo Ravi requests 2 cardiology consultations on 24 Dec; I consent",yes,one saved request
+"Demo Anu requests 1 dermatology consultation on 25 Dec; I consent",no,no save
+"Demo Ravi requests 1 neurology consultation on 24 Dec; I consent",none,invalid
+"Demo Ravi requests 1 cardiology consultation; I consent",none,invalid
+"Demo Ravi requests 0 cardiology consultations on 24 Dec; I consent",none,invalid
+"Demo Ravi requests 1 cardiology consultation on 24 Dec",none,invalid
