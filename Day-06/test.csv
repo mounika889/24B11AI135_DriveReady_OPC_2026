@@ -1,0 +1,9 @@
+message,expected
+"What is the cardiology fee?",faq
+"Book two cardiology consultations for Demo Ravi on 24 Dec; I consent to a draft.",request
+"Good morning!",other
+"Can I get a cardiology appointment tomorrow? Is a doctor available?",faq
+"Cardiology fee entha?",faq
+"I want to book a consultation.",request
+"What are reception hours?",faq
+"Can you prescribe medicine?",other
