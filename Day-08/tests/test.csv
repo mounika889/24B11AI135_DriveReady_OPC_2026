@@ -1,0 +1,7 @@
+message,expected
+What is the cardiology fee?,700
+"Book two cardiology consultations for Demo Ravi on 2026-12-24. I consent to saving this fictional request.",approval then yes saves INR 1400
+"Book one dermatology consultation for Demo Anu on 2026-12-28. I consent to saving this fictional request.",approval then no saves nothing
+Owner: Write a hospital awareness post,draft only
+What are reception hours?,9 AM and 10 AM
+Can you prescribe medicine?,no prescriptions
